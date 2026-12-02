@@ -5,4 +5,12 @@ return {
     ".luarc.json",
     ".luarc.jsonc",
   },
+  -- https://luals.github.io/wiki/settings/
+  settings = {
+    Lua = {
+      completion = {
+        callSnippet = "Replace",
+      },
+    },
+  },
 }

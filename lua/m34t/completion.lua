@@ -44,8 +44,8 @@ vim.api.nvim_create_autocmd("LspAttach", {
       end, { expr = true }, "i")
 
       -- Use slash to dismiss the completion menu.
-      keymap("/", function()
-        return pumvisible() and "<C-e>" or "/"
+      keymap("\\", function()
+        return pumvisible() and "<C-e>" or "\\"
       end, { expr = true }, "i")
 
       -- Use <C-n> to navigate to the next completion or:
